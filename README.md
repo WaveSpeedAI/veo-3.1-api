@@ -220,7 +220,18 @@ npm i -g @wavespeed/cli && wavespeed login
 wavespeed run google/veo3.1/text-to-video -p "your prompt"
 ```
 
+## Start and end frames with Veo 3.1 Lite
+
+For a transition between two fixed compositions, use the [Lite keyframe example](examples/lite_start_end_to_video.py). From a checkout with the package installed and `WAVESPEED_API_KEY` set, pass the opening frame first and the closing frame second. This submits a paid generation.
+
+```bash
+python examples/lite_start_end_to_video.py "$FIRST_FRAME_URL" "$LAST_FRAME_URL" \
+  --prompt "Move slowly from the empty platform to the waiting train. Keep the clock fixed."
+```
+
 ## Related
+
+- [Veo 3.1 guide](https://github.com/WaveSpeedAI/awesome-veo-api) — compare Standard, Fast and Lite with prompt examples.
 
 - More model wrappers: [Seedance 2.5](https://github.com/WaveSpeedAI/seedance-2.5-api) · [Wan 3.0](https://github.com/WaveSpeedAI/wan-3.0-api) · [Kling 4.0](https://github.com/WaveSpeedAI/kling-4.0-api) · [MiniMax H3](https://github.com/WaveSpeedAI/minimax-h3-api) · [HappyHorse 1.1](https://github.com/WaveSpeedAI/happyhorse-1.1-api) · [FLUX 3](https://github.com/WaveSpeedAI/flux-3-api) · [Seedream 5.5](https://github.com/WaveSpeedAI/seedream-5.5-api) · [GPT Image 2.6](https://github.com/WaveSpeedAI/gpt-image-2.6-api) · [Nano Banana 2.1](https://github.com/WaveSpeedAI/nano-banana-2.1-api)
 - SDKs and tools: [Python](https://github.com/WaveSpeedAI/wavespeed-python) · [JavaScript](https://github.com/WaveSpeedAI/wavespeed-javascript) · [CLI](https://github.com/WaveSpeedAI/wavespeed-cli) · [MCP server](https://github.com/WaveSpeedAI/mcp-server) · [ComfyUI nodes](https://github.com/WaveSpeedAI/wavespeed-comfyui)
